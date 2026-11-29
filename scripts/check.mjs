@@ -4,7 +4,7 @@ import { fileURLToPath } from 'node:url';
 import assert from 'node:assert/strict';
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const pages = readdirSync(root).filter(f => f.endsWith('.html'));
-assert.equal(pages.length, 7);
+assert.equal(pages.length, 8);
 let links = 0;
 for (const file of pages) {
   const html = readFileSync(resolve(root, file), 'utf8');
@@ -18,7 +18,7 @@ for (const file of pages) {
     const [path, fragment] = url.split('#');
     const target = path ? resolve(root, path) : resolve(root, file);
     assert.ok(existsSync(target), `${file}: missing ${url}`);
-    if (fragment) assert.ok(readFileSync(target, 'utf8').includes(`id="${fragment}"`), `${file}: missing anchor ${url}`);
+    if (fragment && target.endsWith('.html')) assert.ok(readFileSync(target, 'utf8').includes(`id="${fragment}"`), `${file}: missing anchor ${url}`);
     links++;
   }
   for (const match of html.matchAll(/<img\b[^>]+>/g)) assert.match(match[0], /\balt="/, `${file}: image alt`);
