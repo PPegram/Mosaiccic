@@ -30,16 +30,16 @@
       "author": { "@id": "https://mosaiccic.com/phil-pegram.html#person" },
       "publisher": { "@id": "https://mosaiccic.com/#organization" },
       "datePublished": "2026-11-29",
-      "numberOfPages": 112,
+      "numberOfPages": 114,
       "inLanguage": "en-GB",
       "isAccessibleForFree": true,
       "image": "https://mosaiccic.com/assets/Front-Cover.webp",
       "about": "Verified UK and North West England evidence for researchers, marketers, charities and public leaders.",
       "encoding": {
         "@type": "MediaObject",
-        "contentUrl": "https://mosaiccic.com/The%20State%20Of%20It%20-%20Mosaic%20CIC%20-%20Online.pdf",
+        "contentUrl": "https://mosaiccic.com/assets/The%20State%20Of%20It%20-%20Phil%20Pegram-compressed.pdf",
         "encodingFormat": "application/pdf",
-        "contentSize": "12.4 MB"
+        "contentSize": "16.6 MB"
       }
     }
   ]
