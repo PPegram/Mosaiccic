@@ -1,0 +1,46 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://mosaiccic.com/#organization",
+      "name": "MOSAIC CIC",
+      "slogan": "Pieces for Change",
+      "url": "https://mosaiccic.com/",
+      "description": "Community interest company researching barriers to work, skills and opportunity in North West England.",
+      "areaServed": "North West England",
+      "founder": { "@id": "https://mosaiccic.com/phil-pegram.html#person" },
+      "sameAs": ["https://www.linkedin.com/company/mosaic-cic"]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://mosaiccic.com/phil-pegram.html#person",
+      "name": "Phil Pegram",
+      "url": "https://mosaiccic.com/phil-pegram.html",
+      "jobTitle": "Head of Insights, Analytics and Market Research",
+      "worksFor": { "@type": "Organization", "name": "TalkTalk" },
+      "affiliation": { "@type": "CollegeOrUniversity", "name": "Teesside University" },
+      "sameAs": ["https://www.linkedin.com/in/philpegram"]
+    },
+    {
+      "@type": "Book",
+      "@id": "https://mosaiccic.com/the-state-of-it.html#handbook",
+      "name": "The State of It: 2027 Practitioner Handbook",
+      "url": "https://mosaiccic.com/the-state-of-it.html",
+      "author": { "@id": "https://mosaiccic.com/phil-pegram.html#person" },
+      "publisher": { "@id": "https://mosaiccic.com/#organization" },
+      "datePublished": "2026-11-29",
+      "numberOfPages": 112,
+      "inLanguage": "en-GB",
+      "isAccessibleForFree": true,
+      "image": "https://mosaiccic.com/assets/Front-Cover.webp",
+      "about": "Verified UK and North West England evidence for researchers, marketers, charities and public leaders.",
+      "encoding": {
+        "@type": "MediaObject",
+        "contentUrl": "https://mosaiccic.com/The%20State%20Of%20It%20-%20Mosaic%20CIC%20-%20Online.pdf",
+        "encodingFormat": "application/pdf",
+        "contentSize": "12.4 MB"
+      }
+    }
+  ]
+}

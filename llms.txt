@@ -1,0 +1,23 @@
+# MOSAIC CIC
+
+> MOSAIC CIC ("Pieces for Change") is a community interest company researching barriers to work, skills and opportunity in North West England. It was founded by Phil Pegram. Its first publication is The State of It, a 112-page 2027 Practitioner Handbook published on 29 November 2026.
+
+## Key pages
+
+- [Home](https://mosaiccic.com/): What MOSAIC does and why it exists.
+- [The State of It](https://mosaiccic.com/the-state-of-it.html): Read online or download the 2027 Practitioner Handbook by Phil Pegram.
+- [Our approach](https://mosaiccic.com/approach.html): How MOSAIC proposes to research structural barriers, involve communities and test practical responses.
+- [Phil Pegram](https://mosaiccic.com/phil-pegram.html): Founder profile. Head of Insights, Analytics and Market Research at TalkTalk and DBA researcher at Teesside University.
+- [Get in touch](https://mosaiccic.com/contact.html): Contact is via LinkedIn.
+
+## Publication
+
+- [The State of It (PDF, 12.4 MB)](https://mosaiccic.com/The%20State%20Of%20It%20-%20Mosaic%20CIC%20-%20Online.pdf): 112 pages of verified UK and North West England evidence, grounded in Greater Manchester, Liverpool City Region, Cheshire and Warrington, Lancashire and Cumbria. Author: Phil Pegram. Publisher: MOSAIC CIC.
+
+## Optional
+
+- [Entity map (JSON-LD)](https://mosaiccic.com/entity-map.json): Machine-readable links between MOSAIC CIC, Phil Pegram and the handbook.
+- [Website privacy](https://mosaiccic.com/privacy.html)
+- [Accessibility](https://mosaiccic.com/accessibility.html)
+- [MOSAIC CIC on LinkedIn](https://www.linkedin.com/company/mosaic-cic)
+- [Phil Pegram on LinkedIn](https://www.linkedin.com/in/philpegram)
